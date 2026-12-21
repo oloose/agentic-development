@@ -2,50 +2,43 @@
 
 CLI tools to install so an agent works efficiently with files, search, data, documents and images.
 
-- Tier: **S** very recommended, **A** recommended, **B** situational, **C** niche/fallback, **D**/**E** avoid. Ranked within each purpose.
-- Familiarity: models know old tools (grep, jq, pandoc, tesseract, ImageMagick) best. Newer ones (qsv, ast-grep, docling, markitdown) need `--help` or a usage snippet.
-- Install commands: Debian/Ubuntu (`apt`) and macOS (`brew`). Windows: use WSL.
-- Each tool file: tier and use at top, details, install, instruction snippet.
+- **[Essentials](essentials.md): what everyone working with a coding agent should install**
+- **[Overview](overview.md): quick reference of the best tool per need, by tier**
 
-## Tiers by purpose
+> **Note:** tiers are editorial judgement: usefulness, setup effort, license and model familiarity (surveyed for Claude, GPT and Gemini). They are not measured quality; a quality test is open.
 
-| Purpose | S | A | B | C |
-|---|---|---|---|---|
-| Text/code search | [rg](rg.md) | | | |
-| Find files | | [fd](fd.md) | | |
-| Structural code search | | [ast-grep](ast-grep.md) | | |
-| Symbols | | | [ctags](ctags.md) | |
-| Repo overview | | [tokei](tokei.md) | [tree](tree.md) | |
-| JSON / YAML / CLI output | [jq](jq.md) | [yq](yq.md) | [jc](jc.md) | |
-| Tabular data | [duckdb](duckdb.md) | [sqlite3](sqlite3.md), [qsv](qsv.md) | [miller](miller.md) | [csvkit](csvkit.md) |
-| File type | [file](file.md) | | | |
-| Office/HTML/EPUB to text | [pandoc](pandoc.md) | [libreoffice](libreoffice.md) | [markitdown](markitdown.md) | |
-| PDF text (simple) | [poppler](poppler.md) | | [qpdf](qpdf.md) (structure ops) | |
-| PDF text (complex layout) | | [docling](docling.md) | | [marker](marker.md) |
-| OCR | [tesseract](tesseract.md) | [ocrmypdf](ocrmypdf.md) | | |
-| Images | [imagemagick](imagemagick.md) | [exiftool](exiftool.md) | [zbar](zbar.md), [opencv](opencv.md) | [libvips](libvips.md) |
-| Video/audio | [ffmpeg](ffmpeg.md) | | | |
-| Dev workflow | [gh](gh.md) | [uv](uv.md), [shellcheck](shellcheck.md) | [repomix](repomix.md) | [difftastic](difftastic.md) |
+## Research questions
 
-## Document extraction flow
+Topic: tooling that optimizes how an AI agent works with files, filesystem, file types, search and lookups.
 
-```mermaid
-flowchart TD
-  A[Unknown file] --> B[file]
-  B -->|DOCX/HTML/EPUB| C[pandoc -t gfm]
-  B -->|DOC/PPT/XLS/RTF| D[soffice --convert-to] --> C
-  B -->|PPTX/XLSX/mixed| M[markitdown]
-  B -->|PDF| E[pdftotext -layout]
-  E -->|no text: scanned| F[ocrmypdf] --> E
-  E -->|tables/columns garbled| G[docling]
-  G -->|still bad| H[marker]
-  B -->|image| I[view directly / tesseract]
-  B -->|CSV/JSON/Parquet| J[duckdb]
-```
+Starting point: LLMs are trained on tools like `grep`; support for tools like `jq` depends on OS and setup; `markitdown` extracts text from the most common file types.
+
+- Which other tools are very helpful to have installed so an LLM can get things done?
+- Which tools are LLMs most trained on to optimize their workflow?
+- What does an LLM do if it looks for a tool like `rg` and it is not installed?
+- Which tool is an LLM most trained on, and which would it prefer, for document extraction?
+
+Survey of Claude, GPT and Gemini models: [model-tool-survey](_research/model-tool-survey/README.md)
+
+## Categories
+
+| Folder | Content |
+|---|---|
+| [search/](search/) | Text/code search, file lookup, code rewrites, file types |
+| [data/](data/) | JSON, YAML, CSV, Parquet, SQL |
+| [documents/](documents/) | Office, PDF, OCR, web pages |
+| [media/](media/) | Images, audio, video |
+| [dev/](dev/) | GitHub, Python, linting, security scans |
+
+- Each tool file: tier and use at top, details, install, instruction snippet
+- Tiers: **S** very recommended, **A** recommended, **B** situational, **C** niche/fallback, **D**/**E** avoid; ranked per need
+- Familiarity: models know old tools (grep, jq, pandoc, tesseract, ImageMagick) best; newer ones (ast-grep, docling, markitdown) need `--help` or a usage snippet
+- Install commands: Debian/Ubuntu (`apt`) and macOS (`brew`)
+- Windows: install tools where the agent runs. Native agent: native packages (winget, Scoop); agent inside WSL: `apt`. Tools installed in WSL are not on the PATH of a native agent
 
 ## Agent behaviour when a tool is missing
 
-- Exit code 127 (`command not found`): agent falls back (`grep -r`, `find`, Python), tries to install, or checks `command -v` first
+- POSIX shells return exit code 127 (`command not found`), PowerShell raises `CommandNotFoundException`: agent falls back (`grep -r`, `find`, Python), tries to install, or checks `command -v` first
 - Fallbacks can be clumsy (`grep -r` ignores `.gitignore`)
 - Prevent guessing/installs: list installed tools and an install policy in the instruction file
 
@@ -56,6 +49,6 @@ flowchart TD
 ## General rules
 
 - Non-interactive tools with JSON output (no `fzf`, `less`, `htop`)
-- Cap output: `--max-count`, `LIMIT`, `-L`, `head`
+- Cap output: `head`, `LIMIT`, `fd -d` (depth), `rg --max-count` (per file, not total)
 - Reproducible setup: Brewfile, devcontainer or Nix flake
 - Explicit permission rules for `apt`/`brew`
