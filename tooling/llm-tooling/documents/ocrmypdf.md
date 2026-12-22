@@ -17,8 +17,24 @@
 - **Extra setup:** language packs for non-English text
 
 ## Install
+<details><summary>Linux (Debian/Ubuntu)</summary>
+
 - `sudo apt install ocrmypdf`
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install ocrmypdf`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `uv tool install ocrmypdf`
+- Also [tesseract](tesseract.md#install) and Ghostscript (installer from ghostscript.com, on PATH)
+
+</details>
 
 ## Instruction snippet
 ```md

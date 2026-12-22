@@ -17,8 +17,23 @@
 - **Extra setup:** none
 
 ## Install
+<details><summary>Linux (Debian/Ubuntu)</summary>
+
 - `sudo apt install libimage-exiftool-perl`
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install exiftool`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install OliverBetz.ExifTool`
+
+</details>
 
 ## Instruction snippet
 ```md

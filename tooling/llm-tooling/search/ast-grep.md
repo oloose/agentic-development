@@ -26,9 +26,26 @@
 - **Extra setup:** high for recurring checks: write and test rules, add a skill
 
 ## Install
+<details><summary>Linux</summary>
+
 - `npm i -g @ast-grep/cli`
-- `brew install ast-grep`
 - `cargo install ast-grep --locked`
+
+</details>
+
+<details><summary>macOS</summary>
+
+- `brew install ast-grep`
+- `npm i -g @ast-grep/cli`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install ast-grep.ast-grep`
+- `npm i -g @ast-grep/cli`
+
+</details>
 
 ## Instruction snippet
 ```md

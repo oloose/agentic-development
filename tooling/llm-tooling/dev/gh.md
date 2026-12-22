@@ -18,8 +18,23 @@
 - **Extra setup:** authenticate with `gh auth login` or `GH_TOKEN`
 
 ## Install
+<details><summary>Linux (Debian/Ubuntu)</summary>
+
 - `sudo apt install gh`
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install gh`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install GitHub.cli`
+
+</details>
 
 ## Instruction snippet
 ```md

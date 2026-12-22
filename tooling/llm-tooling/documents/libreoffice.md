@@ -18,8 +18,24 @@
 - **Extra setup:** separate user profile per parallel run
 
 ## Install
+<details><summary>Linux (Debian/Ubuntu)</summary>
+
 - `sudo apt install libreoffice-core libreoffice-writer libreoffice-calc libreoffice-impress`
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install --cask libreoffice`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install TheDocumentFoundation.LibreOffice`
+- `soffice` is not on PATH: add `C:\Program Files\LibreOffice\program`
+
+</details>
 
 ## Instruction snippet
 ```md

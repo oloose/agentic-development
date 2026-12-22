@@ -22,9 +22,26 @@
 - **Extra setup:** Excel needs the `excel` extension (download)
 
 ## Install
-- `brew install duckdb`
+<details><summary>Linux</summary>
+
 - Download CLI from duckdb.org (static binary)
 - Python only: `uv pip install duckdb`
+
+</details>
+
+<details><summary>macOS</summary>
+
+- `brew install duckdb`
+- Python only: `uv pip install duckdb`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install DuckDB.cli`
+- Python only: `uv pip install duckdb`
+
+</details>
 
 ## Instruction snippet
 ```md

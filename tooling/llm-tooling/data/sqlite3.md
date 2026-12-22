@@ -18,8 +18,23 @@
 - **Extra setup:** none
 
 ## Install
+<details><summary>Linux (Debian/Ubuntu)</summary>
+
 - `sudo apt install sqlite3`
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install sqlite`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install SQLite.SQLite`
+
+</details>
 
 ## Instruction snippet
 ```md

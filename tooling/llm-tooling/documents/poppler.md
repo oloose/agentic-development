@@ -18,8 +18,23 @@
 - **Extra setup:** none
 
 ## Install
+<details><summary>Linux (Debian/Ubuntu)</summary>
+
 - `sudo apt install poppler-utils`
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install poppler`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install oschwartz10612.Poppler`
+
+</details>
 
 ## Instruction snippet
 ```md

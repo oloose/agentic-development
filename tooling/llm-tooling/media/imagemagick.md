@@ -20,8 +20,23 @@
 - **Extra setup:** check the version: v6 uses `convert`, v7 `magick`
 
 ## Install
+<details><summary>Linux (Debian/Ubuntu)</summary>
+
 - `sudo apt install imagemagick`
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install imagemagick`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install ImageMagick.ImageMagick`
+
+</details>
 
 ## Instruction snippet
 ```md

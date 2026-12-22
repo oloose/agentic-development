@@ -20,7 +20,23 @@
 - **Extra setup:** models download on first run (network); install isolated
 
 ## Install
+<details><summary>Linux</summary>
+
 - `uv tool install docling`
+
+</details>
+
+<details><summary>macOS</summary>
+
+- `uv tool install docling`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install astral-sh.uv`, then `uv tool install docling`
+
+</details>
 
 ## Instruction snippet
 ```md

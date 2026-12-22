@@ -18,8 +18,23 @@
 - **Extra setup:** none
 
 ## Install
+<details><summary>Linux (Debian/Ubuntu)</summary>
+
 - `sudo apt install ffmpeg`
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install ffmpeg`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install Gyan.FFmpeg`
+
+</details>
 
 ## Instruction snippet
 ```md

@@ -33,7 +33,7 @@ Survey of Claude, GPT and Gemini models: [model-tool-survey](_research/model-too
 - Each tool file: tier and use at top, details, install, instruction snippet
 - Tiers: **S** very recommended, **A** recommended, **B** situational, **C** niche/fallback, **D**/**E** avoid; ranked per need
 - Familiarity: models know old tools (grep, jq, pandoc, tesseract, ImageMagick) best; newer ones (ast-grep, docling, markitdown) need `--help` or a usage snippet
-- Install commands: Debian/Ubuntu (`apt`) and macOS (`brew`)
+- Install commands: collapsible Linux (Debian/Ubuntu `apt`), macOS (`brew`) and Windows (`winget`, IDs verified) boxes
 - Windows: install tools where the agent runs. Native agent: native packages (winget, Scoop); agent inside WSL: `apt`. Tools installed in WSL are not on the PATH of a native agent
 
 ## Agent behaviour when a tool is missing

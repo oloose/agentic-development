@@ -21,7 +21,23 @@
 - **Extra setup:** none; LLM and Azure features need credentials
 
 ## Install
+<details><summary>Linux</summary>
+
 - `uv tool install 'markitdown[all]'`
+
+</details>
+
+<details><summary>macOS</summary>
+
+- `uv tool install 'markitdown[all]'`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install astral-sh.uv`, then `uv tool install 'markitdown[all]'`
+
+</details>
 
 ## Instruction snippet
 ```md

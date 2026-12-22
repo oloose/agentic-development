@@ -18,9 +18,24 @@
 - **Extra setup:** install via brew, snap or go: apt's `yq` is a different tool
 
 ## Install
-- `brew install yq`
+<details><summary>Linux</summary>
+
 - `sudo snap install yq`
 - `go install github.com/mikefarah/yq/v4@latest`
+
+</details>
+
+<details><summary>macOS</summary>
+
+- `brew install yq`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install MikeFarah.yq`
+
+</details>
 
 ## Instruction snippet
 ```md

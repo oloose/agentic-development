@@ -18,8 +18,23 @@
 - **Extra setup:** none
 
 ## Install
+<details><summary>Linux (Debian/Ubuntu)</summary>
+
 - `sudo apt install jq`
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install jq`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install jqlang.jq`
+
+</details>
 
 ## Instruction snippet
 ```md

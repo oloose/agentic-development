@@ -17,7 +17,23 @@
 - **Extra setup:** use the headless build
 
 ## Install
+<details><summary>Linux</summary>
+
 - `uv pip install opencv-python-headless`
+
+</details>
+
+<details><summary>macOS</summary>
+
+- `uv pip install opencv-python-headless`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install astral-sh.uv`, then `uv pip install opencv-python-headless`
+
+</details>
 
 ## Instruction snippet
 ```md

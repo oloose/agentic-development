@@ -18,8 +18,23 @@
 - **Extra setup:** none
 
 ## Install
+<details><summary>Linux (Debian/Ubuntu)</summary>
+
 - `sudo apt install ripgrep`
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install ripgrep`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install BurntSushi.ripgrep.MSVC`
+
+</details>
 
 ## Instruction snippet
 ```md

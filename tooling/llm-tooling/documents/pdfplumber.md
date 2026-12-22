@@ -20,8 +20,26 @@
 - **Extra setup:** none
 
 ## Install
+<details><summary>Linux</summary>
+
 - `uv add pdfplumber`
 - One-off: `uv run --with pdfplumber script.py`
+
+</details>
+
+<details><summary>macOS</summary>
+
+- `uv add pdfplumber`
+- One-off: `uv run --with pdfplumber script.py`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install astral-sh.uv`, then `uv add pdfplumber`
+- One-off: `uv run --with pdfplumber script.py`
+
+</details>
 
 ## Instruction snippet
 ```md

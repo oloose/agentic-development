@@ -16,8 +16,23 @@
 - **Extra setup:** none
 
 ## Install
+<details><summary>Linux (Debian/Ubuntu)</summary>
+
 - `sudo apt install qpdf`
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install qpdf`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install QPDF.QPDF`
+
+</details>
 
 ## Instruction snippet
 ```md

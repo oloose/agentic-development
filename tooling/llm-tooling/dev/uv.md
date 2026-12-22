@@ -16,8 +16,24 @@
 - **Extra setup:** none; downloads Python and packages on demand (network)
 
 ## Install
+<details><summary>Linux</summary>
+
 - `curl -LsSf https://astral.sh/uv/install.sh | sh`
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install uv`
+- `curl -LsSf https://astral.sh/uv/install.sh | sh`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install astral-sh.uv`
+
+</details>
 
 ## Instruction snippet
 ```md

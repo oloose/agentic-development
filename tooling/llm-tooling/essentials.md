@@ -47,13 +47,32 @@ Default toolset to install before working with a coding agent: covers code, data
 
 ## Install
 
-- macOS: `brew install git gh ripgrep fd uv jq yq duckdb sevenzip pandoc poppler` (`file`, `tar`, `unzip` are preinstalled)
-- Debian/Ubuntu: `sudo apt install git gh ripgrep fd-find jq file unzip 7zip pandoc poppler-utils`
-  - Separately: [uv](dev/uv.md#install), [duckdb](data/duckdb.md#install), [yq](data/yq.md#install) (apt's `yq` is a different tool)
-  - [fd](search/fd.md#install) is named `fdfind`: add the symlink
-- Windows: install where the agent runs, see [README](README.md#categories)
-  - `file` and `unzip` come with Git for Windows, in Git Bash only
-  - Built-in `tar` also unpacks zip and 7z: `C:\Windows\System32\tar.exe -xf <archive>`
+<details><summary>Linux (Debian/Ubuntu)</summary>
+
+- `sudo apt install git gh ripgrep fd-find jq file unzip 7zip pandoc poppler-utils`
+- Separately: [uv](dev/uv.md#install), [duckdb](data/duckdb.md#install), [yq](data/yq.md#install) (apt's `yq` is a different tool)
+- [fd](search/fd.md#install) is named `fdfind`: add the symlink
+
+</details>
+
+<details><summary>macOS</summary>
+
+- `brew install git gh ripgrep fd uv jq yq duckdb sevenzip pandoc poppler`
+- `file`, `tar`, `unzip` are preinstalled
+
+</details>
+
+<details><summary>Windows</summary>
+
+- Install where the agent runs, see [README](README.md#categories)
+- `winget install Git.Git GitHub.cli BurntSushi.ripgrep.MSVC sharkdp.fd astral-sh.uv jqlang.jq MikeFarah.yq DuckDB.cli 7zip.7zip JohnMacFarlane.Pandoc oschwartz10612.Poppler` (one winget call per ID if your version accepts only one)
+- **No usable install for `file` and `unzip`:** they come with Git for Windows, in Git Bash only, which agents do not use unless configured
+  - `file`: use [exiftool](media/exiftool.md) (`exiftool -s3 -FileType -MIMEType <file>`), see [file](search/file.md#install)
+  - `unzip`: use the built-in `tar` (below) or `Expand-Archive`
+- Built-in `tar` also unpacks zip and 7z: `C:\Windows\System32\tar.exe -xf <archive>`
+
+</details>
+
 - All systems, after uv: `uv tool install 'markitdown[all]'`
 - Sign in to GitHub: `gh auth login`
 

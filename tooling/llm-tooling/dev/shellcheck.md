@@ -16,8 +16,23 @@
 - **Extra setup:** none
 
 ## Install
+<details><summary>Linux (Debian/Ubuntu)</summary>
+
 - `sudo apt install shellcheck`
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install shellcheck`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install koalaman.shellcheck`
+
+</details>
 
 ## Instruction snippet
 ```md

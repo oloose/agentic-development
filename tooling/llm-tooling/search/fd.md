@@ -18,8 +18,23 @@
 - **Extra setup:** Debian/Ubuntu names it `fdfind`: add a symlink
 
 ## Install
+<details><summary>Linux (Debian/Ubuntu)</summary>
+
 - `sudo apt install fd-find` (binary is `fdfind`; `ln -s $(which fdfind) ~/.local/bin/fd`)
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install fd`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install sharkdp.fd`
+
+</details>
 
 ## Instruction snippet
 ```md

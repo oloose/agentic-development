@@ -17,8 +17,25 @@
 - **Extra setup:** registry rulesets need network access
 
 ## Install
+<details><summary>Linux</summary>
+
 - `uv tool install semgrep`
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install semgrep`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- **No reliable native install:** semgrep targets Linux/macOS; native Windows support is limited
+- **Replacement:** [ast-grep](../search/ast-grep.md) (native Windows binary: `winget install ast-grep.ast-grep`) with own rules for risky patterns (e.g. `eval`, string-built SQL), plus `rg` for hardcoded secrets; no ready-made security rulesets
+- Full rulesets: WSL (then the agent must run inside WSL); `uv tool install semgrep` may work for basic rules
+
+</details>
 
 ## Instruction snippet
 ```md

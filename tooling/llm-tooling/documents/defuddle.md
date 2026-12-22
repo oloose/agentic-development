@@ -21,8 +21,27 @@
 - **Extra setup:** none
 
 ## Install
+<details><summary>Linux</summary>
+
+- `npx -y defuddle` (needs Node.js)
+- `npm i -g defuddle`
+
+</details>
+
+<details><summary>macOS</summary>
+
+- `npx -y defuddle` (needs Node.js: `brew install node`)
+- `npm i -g defuddle`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- Node.js first: `winget install OpenJS.NodeJS.LTS`
 - `npx -y defuddle`
 - `npm i -g defuddle`
+
+</details>
 
 ## Instruction snippet
 ```md

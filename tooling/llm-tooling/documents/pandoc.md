@@ -20,8 +20,23 @@
 - **Extra setup:** PDF output needs a PDF engine (TeX Live is heavy)
 
 ## Install
+<details><summary>Linux (Debian/Ubuntu)</summary>
+
 - `sudo apt install pandoc`
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install pandoc`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install JohnMacFarlane.Pandoc`
+
+</details>
 
 ## Instruction snippet
 ```md

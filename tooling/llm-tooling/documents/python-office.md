@@ -19,8 +19,26 @@
 - **Extra setup:** none
 
 ## Install
+<details><summary>Linux</summary>
+
 - `uv add python-docx openpyxl python-pptx`
 - One-off: `uv run --with python-docx --with openpyxl --with python-pptx script.py`
+
+</details>
+
+<details><summary>macOS</summary>
+
+- `uv add python-docx openpyxl python-pptx`
+- One-off: `uv run --with python-docx --with openpyxl --with python-pptx script.py`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install astral-sh.uv`, then `uv add python-docx openpyxl python-pptx`
+- One-off: `uv run --with python-docx --with openpyxl --with python-pptx script.py`
+
+</details>
 
 ## Instruction snippet
 ```md

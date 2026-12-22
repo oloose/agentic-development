@@ -16,8 +16,23 @@
 - **Extra setup:** none
 
 ## Install
+<details><summary>Linux (Debian/Ubuntu)</summary>
+
 - `sudo apt install zbar-tools`
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install zbar`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install mchehab.zbar`
+
+</details>
 
 ## Instruction snippet
 ```md

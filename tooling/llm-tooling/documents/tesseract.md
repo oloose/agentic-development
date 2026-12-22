@@ -18,8 +18,24 @@
 - **Extra setup:** install language packs beyond English
 
 ## Install
+<details><summary>Linux (Debian/Ubuntu)</summary>
+
 - `sudo apt install tesseract-ocr tesseract-ocr-deu`
+
+</details>
+
+<details><summary>macOS</summary>
+
 - `brew install tesseract tesseract-lang`
+
+</details>
+
+<details><summary>Windows</summary>
+
+- `winget install UB-Mannheim.TesseractOCR`
+- Select German in the installer; add `C:\Program Files\Tesseract-OCR` to PATH
+
+</details>
 
 ## Instruction snippet
 ```md
