@@ -11,7 +11,7 @@ Best tool per need. Tiers: **S** very recommended, **A** recommended, **B** situ
 | Directory structure | | [fd](search/fd.md) (`-t d -d 2`) | | |
 | Syntax-aware code rewrites | | | | [ast-grep](search/ast-grep.md) |
 | Detect file type | [file](search/file.md) | | | |
-| Read archives (zip, tar, 7z) | | tar, unzip, 7z | | |
+| Read archives (tar, zip, 7z) | | [tar](search/tar.md) | [unzip](search/unzip.md) (zip on Linux), [7z](search/7z.md) (7z/rar on Linux, encrypted) | |
 
 ## Structured data
 

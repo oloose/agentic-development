@@ -24,7 +24,7 @@ Survey of Claude, GPT and Gemini models: [model-tool-survey](_research/model-too
 
 | Folder | Content |
 |---|---|
-| [search/](search/) | Text/code search, file lookup, code rewrites, file types |
+| [search/](search/) | Text/code search, file lookup, code rewrites, file types, archives |
 | [data/](data/) | JSON, YAML, CSV, Parquet, SQL |
 | [documents/](documents/) | Office, PDF, OCR, web pages |
 | [media/](media/) | Images, audio, video |
